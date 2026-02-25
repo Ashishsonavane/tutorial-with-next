@@ -1,5 +1,7 @@
 # Next.js with Deno Tutorial
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json&label=CodSpeed)](https://codspeed.io/Ashishsonavane/tutorial-with-next?utm_source=badge)
+
 This project demonstrates how to run a [Next.js](https://nextjs.org) application using [Deno](https://deno.com). It's a complete tutorial example showing how to set up, develop, and deploy a Next.js app in the Deno runtime environment.
 
 ## Make it your own!
